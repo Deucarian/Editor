@@ -28,7 +28,7 @@ namespace Deucarian.Editor.Tests
                 null,
                 null);
 
-            Assert.AreEqual("Deucarian", options.Title);
+            Assert.AreEqual("KernKits", options.Title);
             Assert.AreEqual(string.Empty, options.Message);
             Assert.AreEqual(DeucarianEditorIconIds.Info, options.IconId);
             CollectionAssert.IsEmpty(options.Actions);

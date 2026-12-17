@@ -120,7 +120,7 @@ namespace Deucarian.Editor
                 if (Tools.ContainsKey(tool.Id))
                 {
                     throw new InvalidOperationException(
-                        "Deucarian tool '" + tool.Id + "' is already registered.");
+                        "KernKits tool '" + tool.Id + "' is already registered.");
                 }
 
                 Tools.Add(tool.Id, tool);

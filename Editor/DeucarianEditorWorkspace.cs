@@ -53,7 +53,7 @@ namespace Deucarian.Editor
             var brand = DeucarianEditorWorkspaceControls.Region("workspace-brand", "dw-brand");
             var mark = new DeucarianEditorBrandMark();
             brand.Add(mark);
-            brand.Add(DeucarianEditorWorkspaceControls.Label("Deucarian", "dw-brand-name"));
+            brand.Add(DeucarianEditorWorkspaceControls.Label("KernKits", "dw-brand-name"));
             header.Add(brand);
             ContextButton = DeucarianEditorWorkspaceControls.Button(context, null);
             ContextButton.name = "workspace-context";

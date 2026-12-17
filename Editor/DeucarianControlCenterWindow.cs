@@ -86,7 +86,7 @@ namespace Deucarian.Editor
         {
             DeucarianControlCenterWindow window =
                 DeucarianEditorWindowPages.GetStandalone<DeucarianControlCenterWindow>(
-                    "Deucarian Control Center");
+                    "KernKits Control Center");
             window.showSettings = false;
             window.navigation?.Navigate(DeucarianToolIds.ControlCenter, area == DeucarianControlCenterArea.Developer ? "developer" : null);
             window.selectedArea = area;
@@ -143,7 +143,7 @@ namespace Deucarian.Editor
             pageRoot.Clear();
             workspace = new DeucarianEditorWorkspace(pageRoot, Application.productName);
             workspace.Title.text = "Control Center";
-            workspace.Subtitle.text = "Review project readiness and open installed Deucarian tools.";
+            workspace.Subtitle.text = "Review project readiness and open installed KernKits tools.";
             DeucarianEditorWorkspaceNavigation.Populate(workspace, DeucarianToolIds.ControlCenter, filterNavigation: false);
             workspace.SetSearchPrompt("Search tools and checks…");
             searchField = workspace.SearchField;
@@ -320,7 +320,7 @@ namespace Deucarian.Editor
             workspace.Subtitle.text = selectedArea == DeucarianControlCenterArea.Project
                 ? "Review issues from all installed packages. Open a tool when you are ready to fix one."
                 : selectedArea == DeucarianControlCenterArea.Developer ? "Find advanced tools for your project."
-                : "Review project readiness and open installed Deucarian tools.";
+                : "Review project readiness and open installed KernKits tools.";
             workspace.SelectNavigation(advanced ? "advanced" : DeucarianToolIds.ControlCenter);
             DeucarianEditorWorkspaceControls.Show(workspace.PageActions, !overview && !advanced);
             DeucarianEditorWorkspaceControls.Show(workspace.Footer, !overview && !advanced);

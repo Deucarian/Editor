@@ -53,7 +53,7 @@ namespace Deucarian.Editor.Tests
         public void PackageConstants_AreCorrect()
         {
             Assert.AreEqual("com.deucarian.editor", DeucarianEditorPackageConstants.PackageName);
-            Assert.AreEqual("Deucarian Editor", DeucarianEditorPackageConstants.DisplayName);
+            Assert.AreEqual("KernKit Editor", DeucarianEditorPackageConstants.DisplayName);
             PackageInfo package = PackageInfo.FindForAssembly(typeof(DeucarianEditorPackageConstants).Assembly);
             Assert.NotNull(package, "The editor assembly must resolve to its installed package.");
             Assert.AreEqual(package.version, DeucarianEditorPackageConstants.Version);
