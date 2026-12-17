@@ -1,4 +1,4 @@
-# Deucarian Editor
+# KernKit Editor
 
 ## Asset selection and project defaults
 
@@ -51,18 +51,18 @@ Use **UI scale** in the footer to resize the complete workspace from 75% to 150%
 
 ## What this is
 
-`com.deucarian.editor` is an editor-only Unity package for shared Deucarian editor tooling, branded editor chrome, fixed icons, layout helpers, and UX standards.
+`com.deucarian.editor` is an editor-only Unity package for shared KernKits editor tooling, branded editor chrome, fixed icons, layout helpers, and UX standards.
 
-This package is not runtime theming. Its visual theme is package-owned. Deucarian editor windows use package-owned Tideline light/dark colors, DINish interface typography, and brand resources so every Deucarian package presents the same quiet, readable editor experience. The editor treatment follows the active Unity skin.
+This package is not runtime theming. Its visual theme is package-owned. KernKits editor windows use package-owned Tideline light/dark colors, DINish interface typography, and brand resources so every KernKit package presents the same quiet, readable editor experience. The editor treatment follows the active Unity skin.
 
-Runtime theme assets from `com.deucarian.theming` must never control Deucarian editor windows.
+Runtime theme assets from `com.deucarian.theming` must never control KernKits editor windows.
 
 ## When to use it
 
-- You are building a Deucarian package editor window or inspector and need the shared editor shell.
-- You need fixed Deucarian editor colors, spacing, status badges, cards, buttons, sidebars, or window chrome.
+- You are building a KernKit package editor window or inspector and need the shared editor shell.
+- You need fixed KernKits editor colors, spacing, status badges, cards, buttons, sidebars, or window chrome.
 - You need shared editor-only logo, icon, USS, hero, or placeholder resources.
-- You need a consistent menu and UX standard for Deucarian tools.
+- You need a consistent menu and UX standard for KernKits tools.
 
 ## When not to use it
 
@@ -105,7 +105,7 @@ public sealed class ExampleManagerWindow : EditorWindow
     {
     DeucarianEditorChrome.DrawBrandHeader(
         "Example",
-        "Example Deucarian manager window.");
+        "Example KernKits manager window.");
 
         DeucarianEditorChrome.DrawSectionHeader("Assets");
 
@@ -184,7 +184,7 @@ Compact from 900 through 1179 px, and Wide at 1180 px or above. The shared
 drawer/footer factories provide presentation only; operation models and package
 behavior remain in the consuming package.
 
-## Deucarian Control Center
+## KernKits Control Center
 
 Open `Tools/Deucarian/Control Center...` to review project readiness, search installed capabilities, and deep-link to the standalone workflows owned by each package. Packages contribute sanitized cards, sections, and tools through `DeucarianControlCenterRegistry` and `DeucarianToolRegistry`; the shell does not copy domain state or workflow logic.
 
@@ -204,13 +204,13 @@ This package only includes editor helpers. See `Samples~/README.md` for notes on
 - `DeucarianEditorFields.DrawAssetFieldWithSelectButton`: asset object field with the project selection action on the same row.
 - `DeucarianEditorIcons` and `DeucarianEditorIconIds`: safe dynamic access to the package-owned Lucide catalog, stable shared IDs, legacy package aliases, and the canonical Lucide package fallback.
 - `DeucarianEditorUIResources`: shared UI Toolkit USS, logo, hero, and package placeholder assets.
-- `DeucarianEditorTheme`, `DeucarianEditorSpacing`, and `DeucarianEditorTextures`: fixed Deucarian visual tokens.
+- `DeucarianEditorTheme`, `DeucarianEditorSpacing`, and `DeucarianEditorTextures`: fixed KernKits visual tokens.
 - `DeucarianEditorPalette` and `DeucarianEditorGraphTheme`: the five brand territories and semantic light/dark graph roles for canvases, surfaces, borders, edges, interaction states, and statuses.
 - `DeucarianEditorWindowChrome` and `DeucarianEditorAmbientGlass`: shared wallpaper, readability overlay, ambient glow, grain, vignette, and fixed-window chrome.
 - `DeucarianEditorCards`, `DeucarianEditorSidebar`, `DeucarianEditorButtons`, and `DeucarianEditorStatusPanel`: shared IMGUI frosted-glass cards, sidebars, buttons, validation/status cards, and bottom status bars.
 - `DeucarianEditorStatusBadge`: fixed-color GUILayout and fixed-rect status badges for info, success, warning, error, and disabled states.
 - `DeucarianEditorStyles`: shared cached `GUIStyle` instances.
-- `DeucarianEditorColors`: fixed Deucarian editor colors with minimal light/dark skin readability adaptation.
+- `DeucarianEditorColors`: fixed KernKits editor colors with minimal light/dark skin readability adaptation.
 - `DeucarianEditorWorkbench` and `DeucarianEditorWorkbenchOptions`: composable hybrid window shell exposing toolbar, content, optional drawer, and optional footer regions.
 - `DeucarianEditorResponsiveLayout`: legacy preview calculations plus the exact Wide/Compact/Narrow workbench resolver and idempotent UI Toolkit class application.
 - `DeucarianEditorWorkbenchToolbar` and `DeucarianEditorWorkbenchSurfaces`: domain-neutral toolbar, drawer, row, and footer factories backed by shared USS contracts.
@@ -223,7 +223,7 @@ This package only includes editor helpers. See `Samples~/README.md` for notes on
 
 Works with:
 
-- Deucarian editor windows and inspectors in other packages,
+- KernKits editor windows and inspectors in other packages,
 - package-owned UI Toolkit files that need shared resources,
 - tools registered under stable IDs for Control Center discovery.
 
@@ -247,13 +247,13 @@ Shared UI Toolkit assets live under these package-owned locations:
 
 Current placeholder assets are intentionally named for easy replacement:
 
-- Drop the real Deucarian logo at `Editor/Assets/Logos/DeucarianPlaceholderLogo.png`.
+- Keep the existing logo resource path at `Editor/Assets/Logos/DeucarianPlaceholderLogo.png`.
 - Drop the real Package Installer hero image at `Editor/Assets/Images/DeucarianPackageInstallerPlaceholderHero.png`.
 - Drop the real default package icon at `Editor/Assets/Icons/DeucarianPackagePlaceholderIcon.png`.
 
 Package-specific UI Toolkit files stay in the owning package. Long-term shared logos, icons, and editor brand imagery belong here in `com.deucarian.editor`.
 
-## Deucarian UX standards
+## KernKits UX standards
 
 ### Asset fields
 
@@ -398,7 +398,7 @@ git diff --check
 ## Architecture / Contributor Notes
 
 - [AGENTS.md](AGENTS.md) contains repository-specific ownership and Codex guidance.
-- Deucarian architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
+- KernKits architecture rules live in [Package Registry](https://github.com/Deucarian/Package-Registry/blob/develop/ARCHITECTURE.md).
 - Capability ownership is tracked in [CAPABILITY_OWNERSHIP.md](https://github.com/Deucarian/Package-Registry/blob/develop/CAPABILITY_OWNERSHIP.md).
 
 ## License
@@ -420,3 +420,7 @@ Older IMGUI tools can compose `DeucarianEditorImGuiPage` while retaining their d
 Editor owns the shared Definitions page, declarative synchronization, generated-key infrastructure and build validation. Domain packages supply their own schemas and projections.
 
 See the [authoring walkthrough](Documentation~/DefinitionAuthoring.md). Runtime packages expose their **Definition Workflow** sample through Package Manager.
+
+## Trademarks
+
+Kernwerken, KernKits, KernKit and the Inlay mark identify the studio and its products. The software license grants no trademark rights.

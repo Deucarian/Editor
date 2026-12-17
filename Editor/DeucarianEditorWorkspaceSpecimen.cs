@@ -13,7 +13,7 @@ namespace Deucarian.Editor
         internal void Build()
         {
             workspace.Title.text = "Editor Component Gallery";
-            workspace.Subtitle.text = "Preview the shared controls used to build Deucarian editor UIs.";
+            workspace.Subtitle.text = "Preview the shared controls used to build KernKits editor UIs.";
             DeucarianEditorWorkspaceNavigation.Populate(workspace, "deucarian.editor.workspace-preview");
             var page = Controls.Scroll("workspace-specimen-scroll"); workspace.Content.Add(page);
             page.Add(Controls.Divider());

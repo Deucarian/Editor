@@ -1,12 +1,12 @@
 {
   "name": "com.deucarian.editor",
-  "displayName": "Deucarian Editor",
+  "displayName": "KernKit Editor",
   "version": "1.15.0",
   "unity": "2021.3",
-  "description": "Shared editor tooling and branded editor UI helpers for Deucarian Unity packages.",
+  "description": "Shared editor tooling and branded editor UI helpers for KernKits.",
   "license": "MIT",
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "editor",
     "upm",
     "unity",
@@ -24,7 +24,7 @@
   "samples": [
     {
       "displayName": "Editor Shell Example",
-      "description": "A compiled editor window that composes the shared Deucarian visual shell, header, and panel primitives.",
+      "description": "A compiled editor window that composes the shared KernKits editor shell, header, and panel primitives.",
       "path": "Samples~/EditorShellExample"
     }
   ]

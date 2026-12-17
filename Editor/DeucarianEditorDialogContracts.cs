@@ -57,7 +57,7 @@ namespace Deucarian.Editor
             string iconId,
             IReadOnlyList<DeucarianEditorDialogAction> actions)
         {
-            Title = string.IsNullOrWhiteSpace(title) ? "Deucarian" : title.Trim();
+            Title = string.IsNullOrWhiteSpace(title) ? "KernKits" : title.Trim();
             Message = message ?? string.Empty;
             IconId = string.IsNullOrWhiteSpace(iconId) ? DeucarianEditorIconIds.Info : iconId.Trim();
             Actions = actions ?? Array.Empty<DeucarianEditorDialogAction>();

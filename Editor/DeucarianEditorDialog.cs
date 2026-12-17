@@ -122,7 +122,7 @@ namespace Deucarian.Editor
             _actions = NormalizeActions(options.Actions);
             _completedCallback = completed;
             titleContent = new GUIContent(
-                string.IsNullOrWhiteSpace(options.Title) ? "Deucarian" : options.Title.Trim(),
+                string.IsNullOrWhiteSpace(options.Title) ? "KernKits" : options.Title.Trim(),
                 DeucarianEditorIcons.GetIcon(options.IconId));
         }
 
@@ -168,7 +168,7 @@ namespace Deucarian.Editor
             copy.AddToClassList("deucarian-dialog__copy");
             copyScroll.Add(copy);
 
-            var title = new Label(string.IsNullOrWhiteSpace(_options.Title) ? "Deucarian" : _options.Title.Trim())
+            var title = new Label(string.IsNullOrWhiteSpace(_options.Title) ? "KernKits" : _options.Title.Trim())
             {
                 name = "deucarian-dialog-title",
                 pickingMode = PickingMode.Ignore

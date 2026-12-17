@@ -17,7 +17,7 @@ namespace Deucarian.Editor
         static DeucarianControlCenterBuiltIns()
         {
             DeucarianToolRegistry.Register(new DeucarianToolDescriptor("deucarian.editor.workspace-preview",
-                "Editor Component Gallery", "Preview the shared controls used to build Deucarian editor UIs.",
+                "Editor Component Gallery", "Preview the shared controls used to build KernKits editor UIs.",
                 DeucarianControlCenterArea.Developer, DeucarianEditorWorkspacePreviewWindow.Open, PackageName,
                 iconKey: DeucarianEditorIconIds.Dashboard, createPage: DeucarianEditorWorkspacePreviewWindow.CreatePage));
             ProviderRegistration =
@@ -25,8 +25,8 @@ namespace Deucarian.Editor
             ToolRegistration = DeucarianToolRegistry.Register(
                 new DeucarianToolDescriptor(
                     DeucarianToolIds.ControlCenter,
-                    "Deucarian Control Center",
-                    "Review project readiness and open installed Deucarian tools.",
+                    "KernKits Control Center",
+                    "Review project readiness and open installed KernKits tools.",
                     DeucarianControlCenterArea.Overview,
                     () => DeucarianControlCenterWindow.Open(),
                     PackageName,
