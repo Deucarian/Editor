@@ -19,7 +19,7 @@ namespace Deucarian.Editor
                 activateHandler = (_, root) =>
                 {
                     page?.Dispose();
-                    page = new DeucarianEditorProjectSettingsPage(root, "Control Center", "Set the appearance of Deucarian editor tools in this project.");
+                    page = new DeucarianEditorProjectSettingsPage(root, "Control Center", "Set the appearance of KernKits editor tools in this project.");
                     Build(page.Content);
                 },
                 deactivateHandler = () => { page?.Dispose(); page = null; }
@@ -41,7 +41,7 @@ namespace Deucarian.Editor
                 () => Array.IndexOf(modes, DeucarianEditorAmbientMotionSettings.CurrentMode),
                 index => DeucarianEditorAmbientMotionSettings.SetMode(modes[index]));
             motion.SetEnabled(DeucarianEditorAppearance.DecorativeBackgrounds);
-            form.Note(() => "Applies to Deucarian tools in this project.");
+            form.Note(() => "Applies to KernKits tools in this project.");
             form.Action("editor-project-checks", "Review project checks", () =>
                 DeucarianEditorNavigation.Open(root, DeucarianToolIds.ControlCenter, "project"));
             root.schedule.Execute(() => { form.Refresh(); motion.SetEnabled(DeucarianEditorAppearance.DecorativeBackgrounds); }).Every(500);

@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.editor",
-  "displayName": "Deucarian Editor",
+  "displayName": "KernKit Editor",
   "samplePolicy": "compiled-example",
   "ownedCapabilities": [
     "editor-shell"
