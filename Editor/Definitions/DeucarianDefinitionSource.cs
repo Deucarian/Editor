@@ -36,7 +36,7 @@ namespace Deucarian.Editor.Definitions
         public static string SchemaId(string source)
         {
             var match = Regex.Match(source ?? string.Empty, "^// <deucarian-definition schema=\"([a-zA-Z0-9.-]+)\" />");
-            if (!match.Success) throw new FormatException("This is not an editable Deucarian definition. Create one from its package's Create menu or definition editor.");
+            if (!match.Success) throw new FormatException("This definition cannot be edited here. Create one from its package's Create menu or definition editor.");
             return match.Groups[1].Value;
         }
 
